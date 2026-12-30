@@ -2,7 +2,7 @@
 
 Dua penerapan ini bersifat pilihan, bukan kewajiban. Tawarkan lebih dahulu kepada pengguna ketika naskah ditujukan kepada Presiden. Bila pengguna tidak memilih, jangan terapkan secara diam-diam; sebutkan bahwa keduanya tersedia lalu lanjutkan dengan bentuk biasa.
 
-Keduanya boleh dipakai bersama. Pada naskah untuk Presiden, gabungan keduanya biasanya paling sesuai karena pembaca memutuskan banyak hal lintas sektor dengan waktu baca terbatas.
+Keduanya boleh digabungkan bila pengguna memilihnya. Gabungan tidak menjadi pilihan bawaan: naskah kepada Presiden tetap disusun dengan bentuk biasa bila pengguna tidak memilih.
 
 ## Helicopter view
 
@@ -30,7 +30,7 @@ Ekonomi kata untuk pembaca yang waktunya terbatas. Ringkas bukan berarti memoton
 
 Yang dilakukan:
 
-- Satu pesan utama per paragraf; paragraf pertama menyampaikan keputusan dan alasannya.
+- Satu pesan utama per paragraf; paragraf pertama memuat persoalan dan akibatnya, lalu keputusan yang diminta beserta alasannya.
 - Kalimat aktif, subjek dan tindakan jelas, hindari rantai istilah teknis.
 - Angka secukupnya yang mengubah cara pembaca melihat masalah; rincian hitungan dipindahkan ke apendiks.
 - Setiap kalimat memberi sesuatu yang belum diketahui pembaca dari kalimat sebelumnya.
@@ -48,7 +48,7 @@ Yang dihindari:
 
 | Bagian | Helicopter view | Concise view |
 | --- | --- | --- |
-| Ringkasan Eksekutif | keadaan menyeluruh lebih dahulu, lalu keputusan | paragraf pertama memuat keputusan dan alasannya |
+| Ringkasan Eksekutif | keadaan menyeluruh dan akibatnya lebih dahulu, lalu keputusan | paragraf pertama memuat persoalan dan akibatnya, lalu keputusan yang diminta beserta alasannya |
 | Pendahuluan | taruhan nasional dan lintas sektor | cukup dua sampai tiga paragraf |
 | Deskripsi Masalah | letak penyimpangan di dalam gambaran besar | satu pesan per paragraf, rincian ke apendiks |
 | Rekomendasi | hubungkan pilihan dengan kewenangan lintas lembaga | sebut pilihan dan konsekuensinya tanpa uraian berulang |

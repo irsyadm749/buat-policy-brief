@@ -2,6 +2,42 @@
 
 Format mengikuti [Keep a Changelog](https://keepachangelog.com/id/1.1.0/).
 
+## [1.8.0] - 2026-12-30
+
+### Diperbaiki
+- Pembuka Ringkasan Eksekutif kini satu rumusan di semua tempat: "Buka Ringkasan Eksekutif dari persoalan dan akibatnya, lalu keputusan yang diminta beserta alasannya." Diseragamkan pada `SKILL.md`, `references/model-pengawasan-bpkp.md`, `references/ringkas-dan-helicopter-view.md`, dan blok narasi rujukan opsi di `PANDUAN.md`. Sebelumnya `SKILL.md` menyebut "persoalan, akibat, dan arah perbaikan" sementara bagian lain menyebut "membuka dengan keputusan".
+- `references/penerapan.md`: contoh penerapan tidak lagi melanggar aturannya sendiri. Label tebal "Keputusan.", "Ringkasan Eksekutif.", "Apendiks dan Referensi Utama." dihapus dan diganti heading `##`/`###` agar menjadi heading di .docx; isi "Keputusan." dilebur ke Rekomendasi; placeholder "Jelaskan kondisi pasar ..." diganti paragraf contoh yang utuh; Ringkasan Eksekutif ditulis sebagai paragraf mengalir tanpa label dan dibuka dari persoalan lalu keputusan. Rujukan ke "Outline Policy Brief.docx" yang tidak ada diganti rujukan ke kerangka Outline di `SKILL.md`.
+- `scripts/policy_brief_to_docx.py`:
+  - penekanan `_..._` dan `*...*` diberi batas kata, sehingga `policy_brief_to_docx.py`, `5 * 3 = 15 dan 2*3` tidak lagi menjadi miring;
+  - tautan `[label](url)` di dalam `**tebal**` tetap menjadi hyperlink, dan hyperlink mewarisi tebal/miring;
+  - pipa ter-escape `\|` di sel tabel didukung;
+  - tabel GFM tanpa pipa pembuka (`a | b` dengan pemisah `--- | ---`) kini terbaca;
+  - daftar bernomor mulai ulang di setiap daftar melalui numId baru yang menunjuk abstractNum gaya List Number, dengan `w:startOverride` = 1;
+  - peringatan tabel gagal memakai hitungan `stats["unparsed_table"]` yang dicetak, bukan lagi `pipe_lines_present()`;
+  - frontmatter YAML `--- ... ---` di awal berkas dilewati dan tidak menjadi pemisah halaman;
+  - masukan dibaca dengan `utf-8-sig`, folder induk `--out` dibuat bila belum ada, dan `PermissionError` saat menyimpan dijelaskan dalam bahasa Indonesia (berkas kemungkinan sedang dibuka di Word, kode keluar 2);
+  - `--probe` serta kode keluar 0/1/2/3 dipertahankan; H5-H6 tetap dipetakan ke H4 dan dicatat di docstring.
+- `SKILL.md`: perintah konversi dibuat portabel (`uv --version`, bukan `command -v uv && uv --version`) dan skrip dipanggil dengan `<folder-skill>/scripts/policy_brief_to_docx.py`. Daftar "tidak didukung" disinkronkan dengan `PANDUAN.md` dan docstring: gambar, catatan kaki, sitasi otomatis, blockquote, dan daftar bertingkat; H5-H6 diturunkan ke H4.
+- `SKILL.md`: "Ketiganya" untuk dua view dan gabungannya diganti "Ketiga pilihan itu"; "Rujukan singkat" diseragamkan menjadi "Referensi Utama"; ditambahkan klausa bahwa bila tidak ada giliran balasan pengguna, ketiga pilihan disebut dalam satu kalimat lalu lanjut dengan bentuk biasa.
+- `references/ringkas-dan-helicopter-view.md`: "gabungan keduanya biasanya paling sesuai" diganti "boleh digabungkan bila pengguna memilihnya" agar tidak bertentangan dengan `SKILL.md`; paragraf pertama concise view dan sel tabel Ringkasan Eksekutif mengikuti rumusan pembuka yang sama.
+- `PANDUAN.md`: daftar berkas memuat `opsi-dan-konsekuensi.md` dan `ringkas-dan-helicopter-view.md`; penyebutan pertama PerLAN memakai nama lengkap "Peraturan Lembaga Administrasi Negara (PerLAN) Nomor 28 Tahun 2017" (juga di `README.md`); perintah konversi disamakan; "merge request" menjadi "pull request"; tabel 3c tidak lagi menyebut gabungan sebagai lazim.
+- `README.md`: URL clone ditambahkan pada bagian Memperbarui; "merge request" menjadi "pull request".
+- `.gitignore`: menambah `__pycache__/`, `*.pyc`, `*.docx`, `.venv/`.
+
+### Ditambahkan
+- `references/pola-bahasa-id.md` butir 11-21, diserap dari pola bahasa skill buat-shp: rujukan pendek, penilaian bertolok ukur, kalimat deduktif dan alasan yang wajib, subjudul yang dapat dibantah, perekatan tanda baca, sebut nama pihak, verba atribusi dan afiks, angka/"bahwa"/EYD, daftar tertutup kata mubazir dengan ambang 5 kemunculan per 1.000 kata, penutup Ringkasan Eksekutif, dan bukti pembalik. Daftar periksa penutup ikut ditambah dua pertanyaan.
+- `references/model-pengawasan-bpkp.md` bagian Ringkasan Eksekutif: paragraf terakhir memuat vonis menyeluruh beserta syaratnya, tidak ada fakta yang baru muncul di Ringkasan Eksekutif, satu paragraf satu aspek tanpa nomor. Bagian Deskripsi Masalah menunjuk butir pola bahasa dan melarang "perlu"/"harus"/"seharusnya".
+- `SKILL.md` dan `references/pola-contoh.md`: subjudul harus menyatakan temuan yang dapat dibantah bukti, bukan label topik.
+- `SKILL.md` description: kata pemicu "brief kebijakan", "catatan kebijakan", "ringkasan eksekutif", "naskah arahan Presiden", "PerLAN 28/2017", "helicopter view", "concise view".
+
+### Pemeriksaan
+- Frontmatter `SKILL.md` diparse dengan PyYAML: `name`, `description` (391 karakter), `version: 1.8.0`.
+- `uv run --with python-docx python scripts/policy_brief_to_docx.py --help` keluar 0; `--probe` keluar 0 dengan `python-docx: 1.2.0`.
+- Fixture uji di folder temp (di luar folder skill) memuat frontmatter `---`, nama berkas ber-underscore, `5 * 3 = 15 dan 2*3`, `[label](url)` di dalam tebal, tabel tanpa pipa pembuka, sel berpipa `\|`, dan dua daftar bernomor terpisah. Hasil: keluar 0; heading 7, paragraf 3, butir 2, bernomor 4, tabel 2 (3 baris), pemisah halaman 0, tautan 3. Dibaca kembali dengan python-docx: tiga hyperlink terbentuk (dua di paragraf, satu di sel tabel) dan hyperlink di dalam tebal membawa `w:b`; nama berkas dan perkalian tidak miring; sel berpipa terbaca `pipa escape | tengah`; daftar pertama memakai numId 10 dan daftar kedua numId 11 (keduanya abstractNum 7, dengan `w:startOverride` 1); heading H5 dan H6 menjadi Heading 4; tidak ada page break dari frontmatter.
+- Fixture dengan baris berpipa tanpa baris pemisah: keluar 3 dengan peringatan "2 baris berpipa tidak terbaca sebagai tabel".
+- Berkas keluaran yang tidak dapat ditulis (atribut read-only): keluar 2 dengan pesan bahwa berkas kemungkinan sedang dibuka di Word. Berkas masukan yang tidak ada: keluar 2. Tanpa argumen: kode 2 dari argparse.
+- `references/penerapan.md` dikonversi: keluar 0, 13 heading, 13 paragraf, 0 tabel, 0 pemisah halaman — heading `### Ringkasan Eksekutif` terbentuk dan tidak ada label tebal.
+
 ## [1.7.0]
 
 ### Ditambahkan

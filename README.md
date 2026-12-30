@@ -1,8 +1,8 @@
 # buat-policy-brief
 
-Skill penyusunan policy brief dengan sistematika PerLAN, disusun dari posisi BPKP sebagai penyusun naskah untuk pembaca yang berwenang mengambil keputusan.
+Skill penyusunan policy brief dengan sistematika Peraturan Lembaga Administrasi Negara (PerLAN) Nomor 28 Tahun 2017, disusun dari posisi BPKP sebagai penyusun naskah untuk pembaca yang berwenang mengambil keputusan.
 
-Versi saat ini: **1.7.0**. Lihat [CHANGELOG.md](CHANGELOG.md) untuk riwayat perubahan.
+Versi saat ini: **1.8.0**. Lihat [CHANGELOG.md](CHANGELOG.md) untuk riwayat perubahan.
 
 Berkas ini mengikuti spesifikasi Agent Skills: satu folder berisi `SKILL.md` dengan frontmatter YAML, ditambah berkas rujukan dan skrip pendukung. Karena itu skill dapat dipakai pada berbagai perkakas yang membaca format tersebut, bukan terikat pada satu aplikasi tertentu. Isi instruksinya berupa bahasa alami, sehingga tetap dapat dibaca dan diikuti langsung oleh manusia tanpa perkakas apa pun.
 
@@ -61,6 +61,14 @@ Keduanya tidak saling bergantung: ketiadaan `uv` bukan kerusakan, dan kehadirann
 
 ## Memperbarui
 
+Bila repositori belum ada di mesin Anda:
+
+```bash
+git clone https://github.com/irsyadm749/buat-policy-brief.git
+```
+
+Setelah repositori ada di mesin Anda:
+
 ```bash
 git pull
 ```
@@ -81,7 +89,7 @@ Pada sistem lain, gunakan `ln -s` dengan maksud yang sama. Perlu diketahui: deng
 2. Naikkan `version:` pada frontmatter `SKILL.md` bila isi berubah.
 3. Catat perubahan pada `CHANGELOG.md`, termasuk apa yang diuji dan bagaimana hasilnya.
 4. Commit dengan pesan yang menjelaskan alasan perubahan, bukan hanya nama berkasnya.
-5. Gunakan cabang terpisah dan merge request bila perubahan besar.
+5. Gunakan cabang terpisah dan pull request bila perubahan besar.
 
 ## Perancangan rekomendasi
 

@@ -3,13 +3,13 @@
 Panduan ini untuk manusia, bukan untuk agen. Agen membaca `SKILL.md`; berkas ini menjelaskan
 cara memakai skill dari nol, apa yang bisa diharapkan, dan kesalahan yang sering terjadi.
 
-Versi yang dijelaskan di sini: **1.7.0**.
+Versi yang dijelaskan di sini: **1.8.0**.
 
 ---
 
 ## 1. Skill ini untuk apa
 
-Skill ini membantu menyusun dan mereviu **policy brief** dengan sistematika PerLAN, dari
+Skill ini membantu menyusun dan mereviu **policy brief** dengan sistematika Peraturan Lembaga Administrasi Negara (PerLAN) Nomor 28 Tahun 2017, dari
 posisi BPKP sebagai penyusun, untuk pembaca yang berwenang mengambil keputusan.
 
 Tiga pekerjaan yang ditangani:
@@ -118,19 +118,19 @@ Panduan kerja: [opsi dan konsekuensi](references/opsi-dan-konsekuensi.md). Dalam
 
 ## 3c. Untuk naskah kepada Presiden: pilih tampilan
 
-Bila naskah ditujukan kepada Presiden, Anda dapat memilih penerapan tampilan. Ketiganya tidak mengubah fakta maupun kesimpulan.
+Bila naskah ditujukan kepada Presiden, Anda dapat memilih penerapan tampilan. Ketiga pilihan itu tidak mengubah fakta maupun kesimpulan.
 
 | Pilihan | Arti ringkas | Cocok bila |
 | --- | --- | --- |
 | **Helicopter view** | Gambaran besar lebih dahulu, lalu menyempit ke titik yang menentukan | Persoalannya lintas sektor dan pembaca perlu kerangka sebelum rincian |
 | **Concise view** | Ekonomi kata, satu pesan per paragraf, rincian ke apendiks | Waktu baca terbatas dan naskah harus pendek |
-| **Keduanya** | Gabungan keduanya | Lazim untuk naskah kepada Presiden |
+| **Keduanya** | Gabungan keduanya | Kedua keadaan di atas muncul bersamaan |
 
 Contoh menyebutkannya:
 
 > Susun policy brief untuk Presiden tentang percepatan penurunan stunting. Terapkan helicopter view dan concise view.
 
-Bila tidak disebutkan, naskah disusun dengan bentuk biasa. Agen akan menawarkan pilihan ini satu kali sebelum menyusun, dan tidak menerapkannya tanpa persetujuan Anda.
+Bila tidak disebutkan, naskah disusun dengan bentuk biasa. Agen akan menawarkan pilihan ini satu kali sebelum menyusun, dan tidak menerapkannya tanpa persetujuan Anda. Bila Anda tidak membalas tawaran itu, agen menyebutkan ketiga pilihan dalam satu kalimat lalu menyusun dengan bentuk biasa.
 
 Penjelasan lengkap: `references/ringkas-dan-helicopter-view.md`.
 
@@ -175,16 +175,18 @@ bersifat opsional dan hanya berjalan bila lingkungan menyediakan `uv`.
 ### Memeriksa ketersediaan
 
 ```bash
-command -v uv && uv --version
+uv --version
 ```
 
-Bila perintah tidak ditemukan, lewati bagian ini. Keluaran teks tetap sah, dan .docx dapat
+Bila perintah itu gagal, lewati bagian ini. Keluaran teks tetap sah, dan .docx dapat
 dibuat manual dengan membuka Markdown di Word atau LibreOffice.
 
 ### Mengonversi
 
+Jalankan dari folder skill, dengan `<folder-skill>` diganti jalur folder skill pada mesin Anda:
+
 ```bash
-uv run --with python-docx python scripts/policy_brief_to_docx.py \
+uv run --with python-docx python <folder-skill>/scripts/policy_brief_to_docx.py \
   --in naskah.md --out naskah.docx --title "Policy Brief"
 ```
 
@@ -206,8 +208,10 @@ dan skrip akan menulis peringatan. Baca keluarannya, jangan hanya melihat berkas
 
 ### Yang didukung konverter
 
-Heading, paragraf rata kanan-kiri, daftar butir, daftar bernomor, tabel, tebal, miring,
-tautan, dan `---` sebagai pemisah halaman. Nomor halaman ditambahkan di footer.
+Heading (# sampai ####; H5 dan H6 diturunkan menjadi H4), paragraf rata kanan-kiri, daftar butir,
+daftar bernomor yang mulai ulang di tiap daftar, tabel GFM dengan atau tanpa pipa pembuka (pipa
+di dalam sel ditulis `\|`), tebal, miring, tautan, dan `---` sebagai pemisah halaman. Frontmatter
+YAML di awal berkas dilewati dan tidak menjadi pemisah halaman. Nomor halaman ditambahkan di footer.
 
 ### Yang tidak didukung
 
@@ -267,9 +271,11 @@ scripts/
 references/
   analisis-kebijakan.md         memilih metode analisis sesuai pertanyaan dan data
   model-pengawasan-bpkp.md      sistematika naskah lengkap BPKP
+  opsi-dan-konsekuensi.md       perancangan alternatif dan penilaian konsekuensi
   penerapan.md                  contoh penerapan untuk kepala daerah dan Presiden
   pola-bahasa-id.md             daftar periksa pola bahasa yang menandai naskah mesin
   pola-contoh.md                pola narasi dari contoh policy brief
+  ringkas-dan-helicopter-view.md  concise view dan helicopter view untuk naskah kepada Presiden
   rubrik-diklat.md              rubrik penilaian diklat, bila penugasan memerlukannya
   siklus-kebijakan.md           lima tahap siklus kebijakan dan bentuk naskah tiap tahap
 ```
@@ -286,7 +292,7 @@ memakai skill, tetapi berguna bila ingin tahu dasar suatu anjuran.
 3. Catat perubahan pada `CHANGELOG.md`, termasuk **apa yang diuji dan bagaimana hasilnya**.
    Bedanya "ditambahkan" dan "diuji" penting bagi pembaca berikutnya.
 4. Commit dengan pesan yang menjelaskan alasan perubahan.
-5. Gunakan cabang terpisah dan merge request bila perubahan besar.
+5. Gunakan cabang terpisah dan pull request bila perubahan besar.
 
 Bila mengubah `scripts/policy_brief_to_docx.py`, uji dengan naskah yang memuat tabel dan
 tautan sekaligus, lalu periksa angka pada keluaran skrip. Dua kesalahan yang pernah terjadi
@@ -302,7 +308,7 @@ ketentuan distribusi sebelum membagikannya ke luar unit.
 
 ## Narasi dan rujukan opsi
 
-Penerima, tahap siklus kebijakan, keputusan yang dituju, dan sumber adalah acuan penyusunan. Jangan menjadikannya blok metadata atau narasi orang ketiga seperti "Menteri diminta memilih" atau "policy brief ini ditujukan kepada". Buka Ringkasan Eksekutif dari persoalan, akibat, dan arah perbaikan; sesuaikan kewenangan tanpa mengumumkan siapa pembacanya.
+Penerima, tahap siklus kebijakan, keputusan yang dituju, dan sumber adalah acuan penyusunan. Jangan menjadikannya blok metadata atau narasi orang ketiga seperti "Menteri diminta memilih" atau "policy brief ini ditujukan kepada". Buka Ringkasan Eksekutif dari persoalan dan akibatnya, lalu keputusan yang diminta beserta alasannya; sesuaikan kewenangan tanpa mengumumkan siapa pembacanya.
 
 Narasi mengalir tidak berarti melarang daftar. Gunakan nomor untuk urutan langkah atau butir untuk unsur sejajar ketika lebih mudah dipindai, termasuk kalimat yang menjanjikan "lima hal berikut". Jangan menyembunyikan lima unsur itu dalam satu paragraf panjang. Hindari label mekanis per paragraf dan subbagian prosedural yang memutus argumen, tetapi pertahankan daftar yang memang membantu.
 

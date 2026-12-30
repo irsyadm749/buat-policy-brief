@@ -1,7 +1,7 @@
 ---
 name: buat-policy-brief
-description: Susun atau reviu outline dan policy brief BPKP untuk membantu kepala daerah, Presiden, atau pimpinan tertinggi yang berwenang mengambil keputusan kebijakan berbasis bukti, dengan sistematika PerLAN.
-version: 1.7.0
+description: Susun atau reviu outline dan policy brief (brief kebijakan, catatan kebijakan, ringkasan eksekutif, naskah arahan Presiden) BPKP untuk membantu kepala daerah, Presiden, atau pimpinan tertinggi yang berwenang mengambil keputusan kebijakan berbasis bukti, dengan sistematika Peraturan Lembaga Administrasi Negara (PerLAN) Nomor 28 Tahun 2017, termasuk helicopter view dan concise view.
+version: 1.8.0
 ---
 
 # Policy brief BPKP untuk pengambil keputusan
@@ -48,7 +48,7 @@ Pemeriksaan harus adil, bukan kesimpulan dipaksa seimbang. Boleh merekomendasika
 
 ## Narasi dan rujukan opsi
 
-Penerima, tahap siklus kebijakan, keputusan yang dituju, dan sumber adalah acuan penyusunan. Jangan menjadikannya blok metadata atau narasi orang ketiga seperti "Menteri diminta memilih" atau "policy brief ini ditujukan kepada". Buka Ringkasan Eksekutif dari persoalan, akibat, dan arah perbaikan; sesuaikan kewenangan tanpa mengumumkan siapa pembacanya.
+Penerima, tahap siklus kebijakan, keputusan yang dituju, dan sumber adalah acuan penyusunan. Jangan menjadikannya blok metadata atau narasi orang ketiga seperti "Menteri diminta memilih" atau "policy brief ini ditujukan kepada". Buka Ringkasan Eksekutif dari persoalan dan akibatnya, lalu keputusan yang diminta beserta alasannya; sesuaikan kewenangan tanpa mengumumkan siapa pembacanya.
 
 Narasi mengalir tidak berarti melarang daftar. Gunakan nomor untuk urutan langkah atau butir untuk unsur sejajar ketika lebih mudah dipindai, termasuk kalimat yang menjanjikan "lima hal berikut". Jangan menyembunyikan lima unsur itu dalam satu paragraf panjang. Hindari label mekanis per paragraf dan subbagian prosedural yang memutus argumen, tetapi pertahankan daftar yang memang membantu.
 
@@ -56,29 +56,29 @@ Rujuk opsi dalam narasi dengan nama tindakan singkat dan bermakna, misalnya "pem
 
 ## Pilihan tampilan untuk naskah kepada Presiden
 
-Naskah yang ditujukan kepada Presiden dapat disusun dengan **helicopter view**, **concise view**, atau keduanya. Ketiganya bersifat pilihan pengguna, bukan kewajiban, dan tidak mengubah fakta maupun kesimpulan.
+Naskah yang ditujukan kepada Presiden dapat disusun dengan **helicopter view**, **concise view**, atau gabungan keduanya. Ketiga pilihan itu ditawarkan kepada pengguna, bukan diwajibkan, dan tidak mengubah fakta maupun kesimpulan.
 
-Tawarkan lebih dahulu, satu kali, sebelum menyusun: apakah hendak diterapkan helicopter view, concise view, atau keduanya. Bila pengguna tidak memilih, susun dengan bentuk biasa dan jangan menerapkannya secara diam-diam. Baca [concise view dan helicopter view](references/ringkas-dan-helicopter-view.md) untuk pengertian, cara penerapan, pengaruhnya pada tiap bagian, dan penyesuaian khusus pembaca Presiden.
+Tawarkan lebih dahulu, satu kali, sebelum menyusun: apakah hendak diterapkan helicopter view, concise view, atau keduanya. Bila pengguna tidak memilih, susun dengan bentuk biasa dan jangan menerapkannya secara diam-diam. Bila tidak ada giliran balasan pengguna sebelum naskah disusun, sebutkan ketiga pilihan itu dalam satu kalimat lalu lanjutkan dengan bentuk biasa. Baca [concise view dan helicopter view](references/ringkas-dan-helicopter-view.md) untuk pengertian, cara penerapan, pengaruhnya pada tiap bagian, dan penyesuaian khusus pembaca Presiden.
 
 ## Outline
 
-Gunakan tiga bagian utama seperti dalam contoh outline pengguna:
+Gunakan tiga bagian utama seperti dalam kerangka berikut:
 
 1. **Pendahuluan**. Satu paragraf ringkas tentang situasi, alasan isu penting sekarang, penerima brief, dan keputusan yang akan dibahas sejauh sudah jelas.
-2. **Isu strategis**. Gunakan subjudul yang menyatakan inti tiap isu. Susun satu paragraf ringkas per isu sebagai titik awal. Masukkan bukti kunci, artinya bagi kebijakan, dan celah yang menentukan arah analisis. Tambah paragraf bila diperlukan untuk menjelaskan hubungan antarisu.
+2. **Isu strategis**. Gunakan subjudul yang menyatakan temuan yang dapat dibantah bukti, bukan label topik. Susun satu paragraf ringkas per isu sebagai titik awal. Masukkan bukti kunci, artinya bagi kebijakan, dan celah yang menentukan arah analisis. Tambah paragraf bila diperlukan untuk menjelaskan hubungan antarisu.
 3. **Arah rekomendasi**. Rumuskan arah tindakan per isu, pihak berwenang, dan dasar pemilihannya secara ringkas. Sebut indikasi cara menilai hasil bila sudah tersedia. Kembangkan perbandingan opsi, tahapan pelaksanaan, dan pengukuran rinci saat menyusun naskah lengkap.
 
-Gunakan judul outline, paragraf naratif padat, dan sitasi singkat di dekat klaim. Grafik opsional bila membantu menjelaskan bukti utama. Secara bawaan outline berakhir pada Arah rekomendasi. Tambahkan Ringkasan Eksekutif, Rujukan singkat, atau bagian lain hanya jika diminta atau jika pengguna meminta mengikuti contoh yang memuat bagian itu. Apendiks, Referensi Utama, serta bagian khusus Dasar Hukum dan Sumber Data ditiadakan pada outline bawaan. Untuk contoh penerapan, lihat [kerangka naratif SPHP](references/penerapan.md).
+Gunakan judul outline, paragraf naratif padat, dan sitasi singkat di dekat klaim. Grafik opsional bila membantu menjelaskan bukti utama. Secara bawaan outline berakhir pada Arah rekomendasi. Tambahkan Ringkasan Eksekutif, Referensi Utama, atau bagian lain hanya jika diminta atau jika pengguna meminta mengikuti contoh yang memuat bagian itu. Apendiks, Referensi Utama, serta bagian khusus Dasar Hukum dan Sumber Data ditiadakan pada outline bawaan. Untuk contoh penerapan, lihat [kerangka naratif SPHP](references/penerapan.md).
 
 ## Policy brief lengkap
 
-Ikuti [model naskah](references/model-pengawasan-bpkp.md). Urutannya Judul, Ringkasan Eksekutif, Pendahuluan, Deskripsi Masalah, Rekomendasi, Apendiks jika diperlukan, dan Referensi Utama. Ringkasan Eksekutif mendahului Pendahuluan dan dapat dibaca mandiri. Tempatkan keputusan dan alasan utama di depan. Tulis dengan suara analis BPKP yang menjelaskan persoalan kepada pimpinan.
+Ikuti [model naskah](references/model-pengawasan-bpkp.md). Urutannya Judul, Ringkasan Eksekutif, Pendahuluan, Deskripsi Masalah, Rekomendasi, Apendiks jika diperlukan, dan Referensi Utama. Ringkasan Eksekutif mendahului Pendahuluan dan dapat dibaca mandiri. Keputusan yang diminta dan alasan utamanya muncul pada paragraf pertama setelah persoalan dan akibatnya. Tulis dengan suara analis BPKP yang menjelaskan persoalan kepada pimpinan.
 
 Naskah ditulis mengalir. Judul langsung diikuti Ringkasan Eksekutif tanpa blok keterangan penerima,
 tahap, atau sumber. Ringkasan Eksekutif ditulis dalam paragraf, bukan label tebal per butir.
 Rekomendasi ditulis sebagai paragraf yang meneruskan argumen, tanpa subbagian mekanis seperti
 kriteria, rincian opsi, cara menilai hasil, atau akibat tidak mengambil keputusan. Tabel tetap boleh
-dipakai bila perbandingan lebih mudah dipahami dalam bentuk tabel. Ringkasan Eksekutif membuka dengan keputusan dan alasannya. Pendahuluan menjelaskan apa yang dialami warga atau layanan. Deskripsi Masalah menghubungkan bukti dengan akibat dan pilihan. Mulai paragraf dari pesan yang perlu dipahami pembaca, lalu pilih angka yang mengubah cara ia melihat masalah atau menentukan tindakan. Gunakan kalimat aktif dan transisi yang menjelaskan hubungan antargagasan. Baca ulang untuk merapikan pola kalimat, pengulangan, dan istilah teknis yang menghambat alur. Saat merapikan, pakai [pemeriksaan pola bahasa](references/pola-bahasa-id.md) sebagai daftar periksa satu lintasan; jangan ubah fakta, angka, atau istilah PerLAN. Gunakan prinsip bahasa yang sama pada outline, dengan uraian sesuai kedalaman kerangka. Pakai visual jika memperjelas temuan atau perbandingan opsi, dengan sumber, satuan, periode, dan cakupan. Tempatkan rincian teknis yang dibutuhkan untuk menelusuri bukti di Apendiks.
+dipakai bila perbandingan lebih mudah dipahami dalam bentuk tabel. Ringkasan Eksekutif membuka dari persoalan dan akibatnya, lalu keputusan yang diminta beserta alasannya. Pendahuluan menjelaskan apa yang dialami warga atau layanan. Deskripsi Masalah menghubungkan bukti dengan akibat dan pilihan. Mulai paragraf dari pesan yang perlu dipahami pembaca, lalu pilih angka yang mengubah cara ia melihat masalah atau menentukan tindakan. Gunakan kalimat aktif dan transisi yang menjelaskan hubungan antargagasan. Baca ulang untuk merapikan pola kalimat, pengulangan, dan istilah teknis yang menghambat alur. Saat merapikan, pakai [pemeriksaan pola bahasa](references/pola-bahasa-id.md) sebagai daftar periksa satu lintasan; jangan ubah fakta, angka, atau istilah PerLAN. Gunakan prinsip bahasa yang sama pada outline, dengan uraian sesuai kedalaman kerangka. Pakai visual jika memperjelas temuan atau perbandingan opsi, dengan sumber, satuan, periode, dan cakupan. Tempatkan rincian teknis yang dibutuhkan untuk menelusuri bukti di Apendiks.
 
 Lihat [contoh penerapan](references/penerapan.md) untuk brief kepada kepala daerah dan penyesuaian untuk Presiden. Gunakan [pola narasi dari contoh policy brief](references/pola-contoh.md) saat menyusun alur atau menyunting naskah yang masih terasa mekanis. Jaga satu pertanyaan kebijakan dari pembuka hingga rekomendasi dan gunakan penghubung yang menjelaskan hubungan antargagasan. Terapkan [rubrik diklat](references/rubrik-diklat.md) hanya jika penugasan memang menggunakannya. Format tugas dapat menentukan panjang dan kedalaman dalam sistematika PerLAN.
 
@@ -92,23 +92,26 @@ menyediakan shell dengan `uv`, dan tidak diperlukan untuk menyusun naskah.
 **Periksa lebih dahulu.** Jangan menganggap `uv` tersedia. Uji dengan:
 
 ```bash
-command -v uv && uv --version
+uv --version
 ```
 
-Bila perintah tidak ditemukan, lanjutkan tanpa bagian ini dan sampaikan kepada pengguna
+Bila perintah itu gagal, lanjutkan tanpa bagian ini dan sampaikan kepada pengguna
 bahwa keluaran berupa teks.
 
-**Markdown ke .docx.** Simpan naskah sebagai berkas Markdown, lalu jalankan:
+**Markdown ke .docx.** Simpan naskah sebagai berkas Markdown, lalu jalankan perintah berikut
+dari folder skill, dengan `<folder-skill>` diganti jalur folder skill pada mesin Anda:
 
 ```bash
-uv run --with python-docx python scripts/policy_brief_to_docx.py \
+uv run --with python-docx python <folder-skill>/scripts/policy_brief_to_docx.py \
   --in naskah.md --out naskah.docx --title "Policy Brief"
 ```
 
-`--probe` memeriksa ketergantungan tanpa mengonversi. Skrip mendukung heading, paragraf,
-daftar butir, daftar bernomor, tabel GFM, tebal, miring, tautan `[label](url)`, dan `---`
-sebagai pemisah halaman, serta menambahkan nomor halaman di footer. Gambar, catatan kaki, dan sitasi
-otomatis tidak didukung; bila naskah memerlukannya, sisipkan setelah konversi di Word.
+`--probe` memeriksa ketergantungan tanpa mengonversi. Skrip mendukung heading (# sampai ####;
+H5 dan H6 diturunkan menjadi H4), paragraf, daftar butir, daftar bernomor yang mulai ulang di
+tiap daftar, tabel GFM dengan atau tanpa pipa pembuka, tebal, miring, tautan `[label](url)`,
+dan `---` sebagai pemisah halaman, serta menambahkan nomor halaman di footer. Gambar, catatan
+kaki, sitasi otomatis, blockquote, dan daftar bertingkat tidak didukung; bila naskah
+memerlukannya, sisipkan setelah konversi di Word.
 
 **Format lain.** Untuk PDF, gunakan fungsi cetak peramban atau LibreOffice. Untuk
 memasukkan isi berkas .docx atau .xlsx yang sudah ada, gunakan skill `office-transform`

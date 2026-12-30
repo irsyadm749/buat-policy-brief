@@ -56,6 +56,55 @@ Catatan: tanda pisah panjang dan huruf tebal pada setiap istilah sering disebut 
 naskah mesin, tetapi keduanya jarang muncul di naskah Indonesia formal. Jangan dijadikan sasaran;
 menghapusnya tidak memperbaiki apa pun.
 
+## Pola yang mengubah ketepatan dan makna
+
+Butir 11 sampai 21 menyentuh ketepatan isi, bukan hanya gaya. Pemeriksaannya satu lintasan
+seperti butir di atas.
+
+11. **Rujukan pendek.** Jangan ganti objek atau argumen dengan "itu", "hal ini", "hal itu",
+    "keduanya", "penyebabnya", atau "selisihnya"; ulangi objek dan angkanya. Paragraf tidak
+    dibuka dengan kata tunjuk seperti "Hal tersebut" atau "Ketiadaan itu". Pengulangan yang
+    memulihkan konteks bukan kemubaziran.
+12. **Penilaian bertolok ukur.** "Masih lemah", "belum optimal", dan "belum memadai" dilarang
+    tanpa pembanding; sebut kriteria atau tolok ukurnya, atau ganti dengan keadaan yang dapat
+    diperiksa. Kata pembatas ("baru", "hanya", "masih", "belum") sebelum angka menyelipkan
+    penilaian; sebelum kata kerja ia menyatakan batas dan sah. "Belum" ditambah penilaian mutu
+    dilarang ("belum optimal"); "belum memiliki ..." dan "belum dapat disimpulkan" dibiarkan.
+    "Perlu", "harus", dan "seharusnya" tidak dipakai di Deskripsi Masalah; tulis akibatnya.
+    Pengecualian: subjudul dan Ringkasan Eksekutif boleh menilai.
+13. **Kalimat deduktif dan alasan yang wajib.** Kalimat pertama paragraf menyatakan klaim yang
+    dapat dibantah; penjelas menyusul. Jelaskan mengapa angka atau bukti membuktikan klaim, bukan
+    mengapa keadaan terjadi. Bila muncul "bukan X, melainkan Y" di bagian alasan, alasannya belum
+    ditulis. Kontras di tempat alasan adalah tanda alasan belum ditulis.
+14. **Subjudul yang dapat dibantah.** Subjudul menyatakan temuan yang dapat dibantah bukti, bukan
+    label topik: "Rantai Pasok" menjadi "Rantai Pasok Belum Sepenuhnya Efisien" (boleh menilai
+    sesuai butir 12). Subjudul yang tidak dapat dibantah oleh bukti bukan temuan.
+15. **Perekatan tanda baca.** Di badan argumen, jumlah titik koma nol. Titik dua hanya untuk
+    daftar, label, atau kutipan. Klaim dan bukti disambung dengan "karena", "sehingga",
+    "sedangkan", atau dipecah menjadi dua kalimat.
+16. **Sebut nama pihak.** Sebut nama badan, unit, dan jabatan pada penyebutan pertama. Sebutan
+    umum ("instansi terkait", "pihak berwenang", "laporan tersebut") tidak dipakai di badan
+    naskah.
+17. **Verba atribusi dan afiks.** "X mencatat ..." diganti "... X berada pada ..." atau
+    "... X memiliki ...". Afiks harus sepadan: ditindaklanjuti, diperbaiki, memengaruhi.
+    Periksa arah makna: "memperkuat keadaan" yang buruk menjadi "memperburuk keadaan".
+18. **Angka, "bahwa", dan EYD.** Setiap angka wajib membawa pembanding atau ambang. Paling banyak
+    dua "bahwa" dalam satu kalimat. "Hasil pengawasan menunjukkan bahwa ..." boleh dipakai asal
+    membawa klaim, dan sekali per bagian. "Tersebut" dan "dimaksud" hanya untuk objek bernama di
+    kalimat itu atau sebelumnya. EYD V: pemisah ribuan titik (1.500), desimal koma (2,5), % tanpa
+    spasi (15%), Rp tanpa spasi (Rp5 juta), tahun ditulis dengan huruf kecil (tahun 2026).
+19. **Daftar tertutup kata mubazir dan ambangnya.** Pantau kata: adanya, terhadap, berbagai,
+    sangat, telah dilakukan, merupakan, bertujuan untuk, diharapkan dapat, dalam rangka,
+    sehubungan dengan, guna, yaitu. Ambang lima kemunculan per 1.000 kata dipakai sebagai pemicu
+    pemeriksaan, bukan target gaya: di atas ambang, periksa satu per satu; di bawah ambang, tidak
+    perlu diburu.
+20. **Penutup Ringkasan Eksekutif.** Paragraf terakhir memuat vonis menyeluruh beserta syaratnya.
+    Tidak ada fakta yang baru muncul di Ringkasan Eksekutif. Satu paragraf memuat satu aspek,
+    tanpa nomor. Model naskahnya ada di [model-pengawasan-bpkp](model-pengawasan-bpkp.md) bagian
+    Ringkasan Eksekutif.
+21. **Bukti pembalik.** Bila bahan memuat bukti yang membalik klaim, laporkan bukti itu; jangan
+    disaring karena tidak cocok dengan arah argumen yang sedang dibangun.
+
 ## Pemeriksaan mekanis
 
 Lima hal ini di luar soal gaya, tetapi paling sering lolos dan paling mudah diperiksa.
@@ -91,3 +140,5 @@ Lima hal ini di luar soal gaya, tetapi paling sering lolos dan paling mudah dipe
 4. Apakah masih ada kata dari daftar di atas yang muncul lebih dari sekali?
 5. Apakah kalimat pembuka Ringkasan Eksekutif dan Pendahuluan menyampaikan hal berbeda?
 6. Apakah keputusan yang diminta masih terbaca di Ringkasan Eksekutif dan di rekomendasi?
+7. Apakah setiap angka membawa pembanding atau ambang, dan setiap penilaian membawa tolok ukur?
+8. Apakah ada kata tunjuk yang menggantikan objek dan angkanya?

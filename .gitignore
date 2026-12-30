@@ -9,3 +9,11 @@ desktop.ini
 
 # Cherry Studio
 *.log
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Keluaran konversi
+*.docx

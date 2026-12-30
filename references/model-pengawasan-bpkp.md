@@ -1,6 +1,6 @@
 # Sistematika policy brief lengkap BPKP
 
-Gunakan Lampiran PerLAN 28/2017, Bab II A.1 dan B.1 untuk naskah lengkap. Untuk outline, gunakan tiga bagian dalam SKILL.md atau ikuti format yang diminta pengguna. Naskah ditulis dari posisi BPKP untuk kepala daerah, Presiden, atau pimpinan tertinggi yang berwenang. Gunakan format ringkas sesuai penugasan dan kebutuhan pembaca. PerLAN memberi panduan sekitar 1.500 kata dan 2–4 halaman dengan batas 8 halaman. [Naskah resmi PerLAN](https://peraturan.bpk.go.id/Download/222430/Peraturan%20LAN%20Nomor%2028%20Tahun%202017.pdf)
+Gunakan Lampiran Peraturan Lembaga Administrasi Negara (PerLAN) Nomor 28 Tahun 2017, Bab II A.1 dan B.1 untuk naskah lengkap. Untuk outline, gunakan tiga bagian dalam SKILL.md atau ikuti format yang diminta pengguna. Naskah ditulis dari posisi BPKP untuk kepala daerah, Presiden, atau pimpinan tertinggi yang berwenang. Gunakan format ringkas sesuai penugasan dan kebutuhan pembaca. PerLAN memberi panduan sekitar 1.500 kata dan 2–4 halaman dengan batas 8 halaman. [Naskah resmi PerLAN](https://peraturan.bpk.go.id/Download/222430/Peraturan%20LAN%20Nomor%2028%20Tahun%202017.pdf)
 
 ## 1. Judul
 
@@ -17,7 +17,9 @@ Tulis setelah analisis selesai, lalu tempatkan sebelum Pendahuluan. Nyatakan kep
 
 Tulis mengalir dalam tiga sampai lima paragraf, bukan sebagai daftar. Jangan memakai label tebal di
 awal paragraf seperti "Keputusan yang diminta.", "Mengapa sekarang.", atau "Temuan.". Label semacam
-itu mengubah ringkasan menjadi daftar isian dan memutus alur bacaan. Buka dari persoalan dan arah perbaikan yang relevan dengan kewenangan pembaca, tanpa menyebut penerima sebagai orang ketiga yang diminta memilih. Bila keputusan bergantung pada syarat, sebut syarat yang paling menentukan.
+itu mengubah ringkasan menjadi daftar isian dan memutus alur bacaan. Buka Ringkasan Eksekutif dari persoalan dan akibatnya, lalu keputusan yang diminta beserta alasannya, sesuai kewenangan pembaca, tanpa menyebut penerima sebagai orang ketiga yang diminta memilih. Bila keputusan bergantung pada syarat, sebut syarat yang paling menentukan.
+
+Paragraf terakhir memuat vonis menyeluruh beserta syaratnya, bukan temuan baru. Tidak ada fakta yang baru muncul di Ringkasan Eksekutif sehingga terasa terputus dari bagian lain. Satu paragraf memuat satu aspek, tanpa nomor.
 
 ## 3. Pendahuluan
 
@@ -25,7 +27,7 @@ Uraikan sasaran kebijakan, keadaan yang memerlukan perhatian sekarang, serta pos
 
 ## 4. Deskripsi Masalah
 
-Mulai dari kesenjangan yang perlu diatasi. Untuk setiap subisu, jelaskan apa yang terjadi, di mana, pada siapa, penyebab yang terdukung, dan konsekuensinya. Kaitkan kondisi dengan sasaran atau tolok ukur. Uji apakah persoalan berasal dari desain kebijakan, kapasitas pelaksanaan, koordinasi, pengendalian, atau faktor luar. Sajikan bukti yang berbeda atau terbatas sesuai cakupannya. Hubungkan setiap simpulan dengan pilihan yang dapat dipertimbangkan pembaca.
+Mulai dari kesenjangan yang perlu diatasi. Untuk setiap subisu, jelaskan apa yang terjadi, di mana, pada siapa, penyebab yang terdukung, dan konsekuensinya. Kaitkan kondisi dengan sasaran atau tolok ukur. Uji apakah persoalan berasal dari desain kebijakan, kapasitas pelaksanaan, koordinasi, pengendalian, atau faktor luar. Sajikan bukti yang berbeda atau terbatas sesuai cakupannya. Hubungkan setiap simpulan dengan pilihan yang dapat dipertimbangkan pembaca. Di bagian ini tidak dipakai "perlu", "harus", atau "seharusnya"; tulis akibatnya, dan ikuti [pola bahasa](pola-bahasa-id.md) butir penilaian bertolok ukur serta kalimat deduktif.
 
 ## 5. Rekomendasi
 
@@ -54,7 +56,7 @@ Cantumkan sumber yang benar-benar mendasari klaim. Sebut dokumen, instansi, peri
 
 ## Sunting untuk pembaca pimpinan
 
-Buat setiap bagian meneruskan argumen. Ringkasan Eksekutif memberi keputusan dan alasannya. Pendahuluan membuat urgensi terasa melalui dampaknya pada warga atau layanan. Deskripsi Masalah menjelaskan apa yang bukti tunjukkan dan bagaimana itu mengubah pilihan. Pilih satu pesan utama per paragraf. Jika dua angka memakai cakupan berbeda, jelaskan hubungan yang relevan dalam bahasa biasa. Pertahankan angka dan batas bukti yang memengaruhi keputusan. Letakkan cara hitung, langkah pencocokan, dan istilah metode di Apendiks bila diperlukan. Gunakan istilah teknis yang penting dengan penjelasan singkat pada penyebutan pertama.
+Buat setiap bagian meneruskan argumen. Ringkasan Eksekutif membuka dari persoalan dan akibatnya, lalu keputusan yang diminta beserta alasannya. Pendahuluan membuat urgensi terasa melalui dampaknya pada warga atau layanan. Deskripsi Masalah menjelaskan apa yang bukti tunjukkan dan bagaimana itu mengubah pilihan. Pilih satu pesan utama per paragraf. Jika dua angka memakai cakupan berbeda, jelaskan hubungan yang relevan dalam bahasa biasa. Pertahankan angka dan batas bukti yang memengaruhi keputusan. Letakkan cara hitung, langkah pencocokan, dan istilah metode di Apendiks bila diperlukan. Gunakan istilah teknis yang penting dengan penjelasan singkat pada penyebutan pertama.
 
 Saat membaca ulang, periksa apakah subjek dan tindakan jelas. Ringkas deretan kalimat berpola seragam, arahan pengujian yang berulang, dan ungkapan abstrak. Sebagai contoh, kalimat tentang rekonsiliasi dokumen distribusi dapat dibuka dengan kebutuhan pimpinan untuk mengetahui apakah warga sudah bisa membeli beras pada harga program. Rincian dokumen menyusul jika diperlukan untuk menilai keandalan temuan.
 
@@ -71,7 +73,7 @@ Lakukan penyuntingan pada tingkat naskah. Baca berurutan judul, kalimat pembuka 
 
 ## Narasi dan rujukan opsi
 
-Penerima, tahap siklus kebijakan, keputusan yang dituju, dan sumber adalah acuan penyusunan. Jangan menjadikannya blok metadata atau narasi orang ketiga seperti "Menteri diminta memilih" atau "policy brief ini ditujukan kepada". Buka Ringkasan Eksekutif dari persoalan, akibat, dan arah perbaikan; sesuaikan kewenangan tanpa mengumumkan siapa pembacanya.
+Penerima, tahap siklus kebijakan, keputusan yang dituju, dan sumber adalah acuan penyusunan. Jangan menjadikannya blok metadata atau narasi orang ketiga seperti "Menteri diminta memilih" atau "policy brief ini ditujukan kepada". Buka Ringkasan Eksekutif dari persoalan dan akibatnya, lalu keputusan yang diminta beserta alasannya; sesuaikan kewenangan tanpa mengumumkan siapa pembacanya.
 
 Narasi mengalir tidak berarti melarang daftar. Gunakan nomor untuk urutan langkah atau butir untuk unsur sejajar ketika lebih mudah dipindai, termasuk kalimat yang menjanjikan "lima hal berikut". Jangan menyembunyikan lima unsur itu dalam satu paragraf panjang. Hindari label mekanis per paragraf dan subbagian prosedural yang memutus argumen, tetapi pertahankan daftar yang memang membantu.
 
